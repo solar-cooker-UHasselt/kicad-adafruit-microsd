@@ -2834,7 +2834,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/cd74hc4050.pdf"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -2858,7 +2858,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Toshiba Semiconductor and Storage"
+		(property "Manufacturer" "Texas Instruments"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -2871,7 +2871,7 @@
 				)
 			)
 		)
-		(property "MPN" "74HC4050D"
+		(property "MPN" "CD74HC4050M96"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -2897,7 +2897,7 @@
 				)
 			)
 		)
-		(property "SPN" "74HC4050DCT-ND"
+		(property "SPN" "296-14529-1-ND"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")

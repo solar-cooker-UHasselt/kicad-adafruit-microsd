@@ -5320,7 +5320,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/cd74hc4050.pdf"
 			(at 93.98 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -5342,7 +5342,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Toshiba Semiconductor and Storage"
+		(property "Manufacturer" "Texas Instruments"
 			(at 93.98 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -5353,7 +5353,7 @@
 				)
 			)
 		)
-		(property "MPN" "74HC4050D"
+		(property "MPN" "CD74HC4050M96"
 			(at 93.98 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -5375,7 +5375,7 @@
 				)
 			)
 		)
-		(property "SPN" "74HC4050DCT-ND"
+		(property "SPN" "296-14529-1-ND"
 			(at 93.98 95.25 0)
 			(hide yes)
 			(show_name no)
