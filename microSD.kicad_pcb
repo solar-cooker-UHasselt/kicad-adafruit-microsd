@@ -2860,7 +2860,7 @@
 				)
 			)
 		)
-		(property "Value" "74HC4050D"
+		(property "Value" "CD74HC4050M96"
 			(at 0 5.9 0)
 			(layer "F.Fab")
 			(uuid "9b4b278a-7869-4c03-89eb-677ac083ae0e")
@@ -2883,7 +2883,7 @@
 				)
 			)
 		)
-		(property "Description" "IC BUFFER NON-INVERT 6V 16SOIC"
+		(property "Description" "Hex non-inverting buffer and high-to-low level shifter, 2 to 6 V supply, inputs up to 15 V, SOIC-16"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -2960,6 +2960,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "SOIC*3.9x9.9mm*P1.27mm*")
 		(path "/d356c110-8312-478c-9d25-b451cc83736f")
 		(sheetname "/")
 		(sheetfile "microSD.kicad_sch")
@@ -3203,7 +3204,7 @@
 			(roundrect_rratio 0.25)
 			(net "GND")
 			(pinfunction "GND_8")
-			(pintype "passive")
+			(pintype "power_in")
 			(uuid "4ef522ee-7b44-44c6-b97b-d7392cbb6f6a")
 		)
 		(pad "9" smd roundrect
@@ -3253,7 +3254,7 @@
 			(roundrect_rratio 0.25)
 			(net "unconnected-(U1-NC-Pad13)")
 			(pinfunction "NC_13")
-			(pintype "passive+no_connect")
+			(pintype "no_connect")
 			(uuid "9d921e54-f695-4229-aad0-df0c44ecb610")
 		)
 		(pad "14" smd roundrect
@@ -3283,7 +3284,7 @@
 			(roundrect_rratio 0.25)
 			(net "unconnected-(U1-NC-Pad16)")
 			(pinfunction "NC_16")
-			(pintype "passive+no_connect")
+			(pintype "no_connect")
 			(uuid "fb3a2ec5-a2ac-44db-8281-1f48cad6e09f")
 		)
 		(embedded_fonts no)
