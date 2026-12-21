@@ -28,16 +28,24 @@ writes every measurement to CSV files on the card over SPI.
 ### Requirements
 
 - [KiCad 10](https://www.kicad.org/download/), to open and edit the board
-- [git](https://git-scm.com), to clone the repo
+- [git](https://git-scm.com), to clone the repo with its library
 - Optional, for the checks: [just](https://just.systems)
 
 ### Clone
 
+Own footprints come from
+[kicad-common](https://github.com/solar-cooker-UHasselt/kicad-common), a git submodule
+at `kicad-common/`. Clone with it:
+
 ```bash
-git clone https://github.com/solar-cooker-UHasselt/kicad-adafruit-microsd.git
+git clone --recurse-submodules https://github.com/solar-cooker-UHasselt/kicad-adafruit-microsd.git
 ```
 
-Own symbols, footprints and 3D models are in `external/`, in the repo itself.
+Or, in a clone made without it:
+
+```bash
+git submodule update --init
+```
 
 ## Usage
 
