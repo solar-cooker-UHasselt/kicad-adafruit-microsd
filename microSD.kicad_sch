@@ -4881,7 +4881,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://gct.co/files/drawings/mem2061.pdf"
 			(at 181.61 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -5188,7 +5188,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/lp2985.pdf"
 			(at 149.86 118.11 0)
 			(hide yes)
 			(show_name no)
