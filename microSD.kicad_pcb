@@ -947,7 +947,7 @@
 			)
 		)
 	)
-	(footprint "external_footprints:logo"
+	(footprint "solar_cooker:solar_cooker_logo"
 		(layer "F.Cu")
 		(uuid "6f59aeec-4500-40de-8be4-9063ebd4ba9d")
 		(at 155.49 113.64)
