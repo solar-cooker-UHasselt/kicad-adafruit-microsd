@@ -33,7 +33,7 @@ writes every measurement to CSV files on the card over SPI.
 
 ### Clone
 
-Own footprints come from
+Own symbols and footprints come from
 [kicad-common](https://github.com/solar-cooker-UHasselt/kicad-common), a git submodule
 at `kicad-common/`. Clone with it:
 

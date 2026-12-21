@@ -25,10 +25,9 @@ microSD.kicad_pro         # project: board setup, pinned libraries, revision
 microSD.kicad_sch         # schematic
 microSD.kicad_pcb         # board layout
 drawing_sheet.kicad_wks   # title block and logos, this repo's own copy
-sym-lib-table             # symbol libraries: solar_cooker from kicad-common, external_library
+sym-lib-table             # symbol library: solar_cooker from kicad-common
 fp-lib-table              # footprint library: solar_cooker from kicad-common
 kicad-common/             # git submodule, own symbols, footprints and 3D models
-external/                 # own symbol of the 74HC4050, not in kicad-common
 justfile                  # ERC, DRC, PDFs, local CI
 .github/workflows/        # thin wrappers calling kicad-ci at @v1
 .github/CODEOWNERS        # who approves pull requests
