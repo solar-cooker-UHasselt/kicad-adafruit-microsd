@@ -2588,7 +2588,7 @@
 				)
 			)
 		)
-		(property "Value" "0.1uF"
+		(property "Value" "1uF"
 			(at 0 1.68 0)
 			(layer "F.Fab")
 			(uuid "8d588cbe-f024-4f12-a4ac-a13ceb601909")
@@ -2611,7 +2611,7 @@
 				)
 			)
 		)
-		(property "Description" "0.1 µF ±10% 100V Ceramic Capacitor X7R 0805 (2012 Metric)"
+		(property "Description" "1µF ±10% 50V Ceramic Capacitor X7R 0805 (2012 Metric)"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -2662,7 +2662,7 @@
 				)
 			)
 		)
-		(property "SPN" "GPC0805104-100"
+		(property "SPN" "GPC0805105"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")

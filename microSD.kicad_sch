@@ -4784,7 +4784,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "0.1uF"
+		(property "Value" "1uF"
 			(at 116.332 117.602 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4817,7 +4817,7 @@
 				)
 			)
 		)
-		(property "Description" "0.1 µF ±10% 100V Ceramic Capacitor X7R 0805 (2012 Metric)"
+		(property "Description" "1µF ±10% 50V Ceramic Capacitor X7R 0805 (2012 Metric)"
 			(at 114.3 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -4861,7 +4861,7 @@
 				)
 			)
 		)
-		(property "SPN" "GPC0805104-100"
+		(property "SPN" "GPC0805105"
 			(at 114.3 116.84 0)
 			(hide yes)
 			(show_name no)
