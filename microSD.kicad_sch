@@ -829,7 +829,7 @@
 							)
 						)
 					)
-					(number "11"
+					(number "SH"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -4942,7 +4942,7 @@
 				)
 			)
 		)
-		(property "Footprint" "external_footprints:GCT_MEM2061-01-188-00-A_REVA"
+		(property "Footprint" "solar_cooker:MEM2061-01-188-00-A"
 			(at 231.14 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -5028,7 +5028,7 @@
 		(pin "3"
 			(uuid "1e5bb67c-5963-4b3f-ab8b-0b129a1f753e")
 		)
-		(pin "11"
+		(pin "SH"
 			(uuid "7b1e8531-65c0-4e2d-89ef-06e4a7196709")
 		)
 		(pin "1"
