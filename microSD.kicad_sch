@@ -5156,7 +5156,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c53eaca8-92ff-4815-8371-7e8224201074")
-		(property "Reference" "IC2"
+		(property "Reference" "U2"
 			(at 143.51 112.395 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5272,7 +5272,7 @@
 		(instances
 			(project "microSD"
 				(path "/ad036549-b5e8-4245-a1bf-e060c1b66544"
-					(reference "IC2")
+					(reference "U2")
 					(unit 1)
 				)
 			)
@@ -5289,7 +5289,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d356c110-8312-478c-9d25-b451cc83736f")
-		(property "Reference" "IC1"
+		(property "Reference" "U1"
 			(at 95.504 73.66 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5437,7 +5437,7 @@
 		(instances
 			(project "microSD"
 				(path "/ad036549-b5e8-4245-a1bf-e060c1b66544"
-					(reference "IC1")
+					(reference "U1")
 					(unit 1)
 				)
 			)
