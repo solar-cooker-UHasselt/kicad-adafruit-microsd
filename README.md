@@ -82,6 +82,15 @@ The board is Adafruit's design, by Limor Fried/Ladyada for Adafruit Industries
 ([PCB source](https://github.com/adafruit/MicroSD-breakout-board)). The KiCad 10 port is
 by Lowie Van Vyve for the UHasselt solar cooker project.
 
+Changes from Adafruit's design:
+
+- Converted from Eagle to KiCad 10, with the layout partly rerouted and our logo
+  added
+- A GCT MEM2061 card holder (J1)
+- A ceramic capacitor for C1 instead of tantalum
+- C2 raised from 0.1 µF to 1 µF, the minimum of the LP2985
+- No mounting holes, Adafruit's board has four
+
 Adafruit invests time and resources providing this open source design. Please support
 Adafruit and open-source hardware by purchasing products from
 [Adafruit](https://www.adafruit.com).
