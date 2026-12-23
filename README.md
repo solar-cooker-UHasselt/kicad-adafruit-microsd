@@ -19,6 +19,8 @@ writes every measurement to CSV files on the card over SPI.
 - [Board page](https://solar-cooker-uhasselt.github.io/kicad-adafruit-microsd/): 3D
   renders, drawings, schematic and board PDF, interactive BOM and the BOM CSV for
   Eurocircuits, rebuilt by CI on every push to `main`
+- [Past orders](https://github.com/solar-cooker-UHasselt/kicad-adafruit-microsd/releases): the files of
+  each version we ordered
 - [PCB source](https://github.com/adafruit/MicroSD-breakout-board): Adafruit's Eagle
   files
 - [Adafruit guide](https://learn.adafruit.com/adafruit-micro-sd-breakout-board-card-tutorial):
